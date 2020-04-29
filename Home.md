@@ -4,6 +4,6 @@ It is based on slightly modified <a href="https://micropython.org/">Micropython<
 
 Here are some wiki links you are probably looking for:
 * Common features
-* Installation
+* [Installation](https://github.com/Isopodus/Wroombian/wiki/Installation)
 * How to write my programs
 * Features in progress
