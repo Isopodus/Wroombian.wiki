@@ -7,6 +7,7 @@ As this project is based on <a href="https://github.com/loboris/MicroPython_ESP3
 - FTP
 - Improved multithreading
 - PSRAM support (firmware rebuid could be needed, please ask for this in the <a href="https://github.com/Isopodus/Wroombian/issues">Issues</a> section to if you really need this)
+- SD card support (I didn't tried this yet, but it should work)
 - And much more! Go to the <a href="https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo">LoBo Micropython</a> page to read the full list.
 
 ### Available commands
