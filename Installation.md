@@ -29,4 +29,4 @@ pip install esptool
   ```
 
 ## Done!
-Now you can start to write your own applications, see the wiki page to get some useful information about this.
+Now you can start to write your own applications, see [this wiki page](https://github.com/Isopodus/Wroombian/wiki/How-to-write-my-programs) to get some useful information about this.
