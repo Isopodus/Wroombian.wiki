@@ -14,7 +14,7 @@ This is how the current directories structure looks like
 ```
 /                         # Device root
 └── flash                 # Device flash folder
-    ├── etc               # Stores different configuration files
+    ├── etc               # Configuration files folder
     │   ├── modules.txt   # Command modules config file
     │   └── settings.txt  # System config file. Device data, telnet user and wifi networks are stored here
     ├── home              # User folder. Consider storing your programs and data here
