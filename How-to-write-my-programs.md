@@ -1,5 +1,5 @@
 ## IDE
-I personally prefer to use [Thonny IDE](https://thonny.org) as the code editor and flash loader, but unfortunately its buit in REPL shell is a bit buggy, so I use [Putty](https://putty.org) serial console instead.
+I personally prefer to use [Thonny IDE](https://thonny.org) as the code editor and file loader, but unfortunately its buit in REPL shell is a bit buggy, so I use [Putty](https://putty.org) serial console instead.
 
 ## Connection
 It is possible to connect to the device via serial port, telnet and ftp (last one is commented out by default).
@@ -26,3 +26,9 @@ This is how the current directories structure looks like
     ├── boot.py           # This two files set up the whole system running
     └── main.py           # Do not change them it unless you know what youre doing
 ```
+
+## Running my own programms
+To run your own program you can write a python script straight on the device using `nano` command **or** load the script from your computer via serial connection. Then use `run <path>` command to run the file in syncronous mode or `run <path> -d` to run it as a separate thread (then manage it with the `service` command).
+
+## Adding my own commands
+To add your own command you need to create CommandModule similar to pip and standard_commands that could be found at /lib/modules folder. Then add your file to the same folder and add it commands configurations using `modules add my_module my_module_class` command, where `my_module` represents your filename without .py and `my_module_class` is the actual command module class name. You can take a look at /etc/modules.txt to see how it is used.
