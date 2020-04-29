@@ -1,4 +1,6 @@
 ## Common features
+Here you can see the list of available features and commands.
+
 ### Available commands: 
 - `help` - show help message
 - `ram` - get RAM load
@@ -24,4 +26,4 @@
 Simply add `--help` key to any command to view it's usage
 
 ## Bash files
-You can also simply type the name of an existing file and the system will try to execute every line as a single bash command.
+You can also simply type the name of an existing file and the system will try to run it as a bash script by executing every line like a separate command.
