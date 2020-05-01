@@ -7,5 +7,11 @@ Here are some wiki links you are probably looking for:
 * [Installation](https://github.com/Isopodus/Wroombian/wiki/Installation)
 * [How to write my programs](https://github.com/Isopodus/Wroombian/wiki/How-to-write-my-programs)
 * [Features in progress](https://github.com/Isopodus/Wroombian/wiki/Features-in-progress)
+##Screenshots
+Here are some screenshots you amy be interested in:
 
-![Example](https://i.imgur.com/pI4nXWY.png)
+![Example1](https://i.imgur.com/pI4nXWY.png)
+
+![Example2](https://i.imgur.com/YXTx7yW.png)
+
+![Example3](https://i.imgur.com/Orks1Fk.png)
