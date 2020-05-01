@@ -9,7 +9,7 @@ Here are some wiki links you are probably looking for:
 * [Features in progress](https://github.com/Isopodus/Wroombian/wiki/Features-in-progress)
 
 ## Screenshots
-Here are some screenshots you amy be interested in:
+Here are some screenshots you may be interested in:
 * Files list and file reading
 
 ![Example1](https://i.imgur.com/pI4nXWY.png)
