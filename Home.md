@@ -8,7 +8,7 @@ Here are some wiki links you are probably looking for:
 * [How to write my programs](https://github.com/Isopodus/Wroombian/wiki/How-to-write-my-programs)
 * [Features in progress](https://github.com/Isopodus/Wroombian/wiki/Features-in-progress)
 
-##Screenshots
+## Screenshots
 Here are some screenshots you amy be interested in:
 * Files list and file reading
 
