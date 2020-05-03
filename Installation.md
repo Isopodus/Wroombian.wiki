@@ -28,5 +28,8 @@ pip install esptool
   esptool --chip esp32 --port COM1 --baud 460800 --before default_reset --after hard_reset write_flash -z --flash_mode dio --flash_freq 40m --flash_size detect 0x1000 bootloader/bootloader.bin 0xf000 phy_init_data.bin 0x10000 MicroPython.bin 0x8000 partitions_mpy.bin 0x8000 partitions_mpy.bin
   ```
 
+## Load system files
+Now you need to load the system files (flash folder content) into device memory. You can use [Thonny IDE](https://thonny.org/) or [uPyCraft](https://randomnerdtutorials.com/install-upycraft-ide-windows-pc-instructions/) for this. To make sure everything is loaded properly, refer to filesystem structure defined on [this page](https://github.com/Isopodus/Wroombian/wiki/How-to-write-my-programs)
+
 ## Done!
 Now you can start to write your own applications, see [this wiki page](https://github.com/Isopodus/Wroombian/wiki/How-to-write-my-programs) to get some useful information about this.
